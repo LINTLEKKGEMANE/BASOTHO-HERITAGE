@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Feedback - Basotho Cultural Heritage</title>
+<style>
+/* --- General Body & Font --- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWvia8jNsDmyKAn01clOkuXKE8d4jIZH46sQ&s");
+    color: #f2fcfd;
+    text-align: center;
+}
+
+/* --- Navigation --- */
+nav {
+    background-color: #07f823;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    margin: 0;
+    flex-wrap: wrap;
+}
+.nav-menu li a {
+    color: #f2fcfd;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.nav-menu li a:hover {
+    color: #38FA4F;
+    background-color: #4B0082;
+}
+
+/* --- Page Title --- */
+h1 {
+    margin-top: 30px;
+    font-size: 2.5em;
+}
+
+/* --- Contact Form Styling --- */
+.contact-form {
+    background-color: rgba(0,0,0,0.6);
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+}
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1em;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #38FA4F;
+    background-color: rgba(255,255,255,0.1);
+}
+.contact-form button {
+    background-color: #07f823;
+    color: #111;
+    padding: 12px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-form button:hover {
+    background-color: #4B0082;
+    color: #f2fcfd;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #07f823;
+    padding: 15px;
+    color: #111;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .contact-form {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="clothing.html">CLOTHING</a></li>
+        <li><a href="music.html">MUSIC</a></li>
+        <li><a href="crafts.html">CRAFTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<!-- Page Title -->
+<h1>Contact & Feedback</h1>
+
+<!-- Contact Form -->
+<form class="contact-form" action="#" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+    <label for="topic">Topic of Interest:</label>
+    <select id="topic" name="topic" required>
+        <option value="">Select a topic</option>
+        <option value="clothing">Traditional Clothing</option>
+        <option value="music">Music & Dance</option>
+        <option value="crafts">Crafts & Art</option>
+        <option value="general">General Inquiry</option>
+    </select>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+    <button type="submit">Submit</button>
+</form>
+
+<!-- Footer -->
+<footer>
+    &copy; 2025 Basotho Cultural Heritage. All rights reserved.
+</footer>
+
+</body>
+</html>

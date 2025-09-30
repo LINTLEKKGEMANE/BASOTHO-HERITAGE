@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traditional Clothing - Basotho Cultural Heritage</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: green;
+    color: #f2fcfd;
+    text-align: center;
+}
+
+nav {
+    background-color: sandybrown;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    margin: 0;
+    flex-wrap: wrap;
+}
+.nav-menu li a {
+    color: #f2fcfd;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.nav-menu li a:hover {
+    color: #38FA4F;
+    background-color: #4B0082;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 2.5em;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+.grid-item {
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+.grid-item:hover {
+    transform: scale(1.05);
+}
+.grid-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+.grid-item p {
+    padding: 15px;
+    font-size: 1em;
+    line-height: 1.4;
+}
+
+footer {
+    background-color: sandybrown;
+    padding: 15px;
+    color: #111;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .grid-item img {
+        height: 180px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="clothing.html">CLOTHING</a></li>
+        <li><a href="music.html">MUSIC</a></li>
+        <li><a href="crafts.html">CRAFTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<h1>Basotho Traditional Clothing</h1>
+
+<div class="grid-container">
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcYKW1yzclL5Zujf68IJu-dAOWGgwuHdjG8g&s" alt="Traditional Blanket">
+        <p>Basotho Blanket - Worn for warmth and ceremonial occasions, symbolizes heritage.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSQafy9u10wvRfI7ATksddEYAxc0v1aV0opA&s" alt="Mokorotlo Hat">
+        <p>Mokorotlo Hat - Iconic conical hat made from straw, worn by men and women.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXtwPMfdava5VvC6FYivhsUgKdbD7BEVKQDw&s" alt="Basotho Dress">
+        <p>Traditional Dress - Colorful garments representing identity and tradition.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1uCK6lqmZzCpGrbWgQmLLJHlHo2l4fJEk1g&s" alt="Ceremonial Attire">
+        <p>Ceremonial Attire - Worn during special events, weddings, and cultural ceremonies.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlNARL3LrID7FrkEui5LF-EfoElbttmGhBEg&s" alt="Men's Attire">
+        <p>Men's Attire - Includes blanket, hat, and accessories for daily and formal wear.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUb4b51NTyupWzvPpJSj6LywA_P_1MWyiwew&s" alt="Women's Attire">
+        <p>Women's Attire - Traditional dresses, blankets, and headpieces worn proudly.</p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Basotho Cultural Heritage. All rights reserved.
+</footer>
+
+</body>
+</html>

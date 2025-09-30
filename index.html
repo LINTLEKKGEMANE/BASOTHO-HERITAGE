@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Basotho Cultural Heritage</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #111;
+    color: #f2fcfd;
+    text-align: center;
+}
+
+nav {
+    background-color: sandybrown;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    margin: 0;
+    flex-wrap: wrap;
+}
+.nav-menu li a {
+    color: #f2fcfd;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.nav-menu li a:hover {
+    color: #38FA4F;
+    background-color: #4B0082;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    max-height: 500px;
+    overflow: hidden;
+}
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0,0,0,0.65);
+    padding: 25px 40px;
+    border-radius: 12px;
+    max-width: 90%;
+}
+.hero-text h1 {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+}
+.hero-text p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+.about {
+    padding: 40px 20px;
+    background-color: rgba(0,0,0,0.7);
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 1000px;
+    text-align: left;
+}
+.about h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+.about p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto 40px auto;
+}
+.highlight-item {
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+.highlight-item:hover {
+    transform: scale(1.05);
+}
+.highlight-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.highlight-item p {
+    padding: 15px;
+    font-size: 1em;
+}
+
+footer {
+    background-color: sandybrown;
+    padding: 15px;
+    color: #111;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-text h1 {
+        font-size: 2em;
+    }
+    .hero-text p {
+        font-size: 1em;
+    }
+    .highlight-item img {
+        height: 150px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="clothing.html">CLOTHING</a></li>
+        <li><a href="music.html">MUSIC</a></li>
+        <li><a href="crafts.html">CRAFTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUlqzXeD__e1IRXI__VRH7mYFJntdD9pyDrQ&s" alt="Basotho Culture">
+    <div class="hero-text">
+        <h1>Welcome to Basotho Cultural Heritage</h1>
+        <p>Discover the rich traditions, music, clothing, crafts, and festivals of the Basotho people. Dive into Lesotho’s vibrant culture and timeless heritage.</p>
+    </div>
+</div>
+
+<div class="about">
+    <h2>About Our Culture</h2>
+    <p>The Basotho people have a rich cultural heritage passed down through generations. From traditional clothing and music to intricate crafts and vibrant festivals, our culture reflects a strong sense of community, identity, and pride. Explore the website to learn more about Basotho history, traditions, and art forms.</p>
+</div>
+
+<div class="highlights">
+    <div class="highlight-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCym3lMfxrJhoAAcQCz54iGIrX4rYX9PfpVg&s" alt="Traditional Clothing">
+        <p>Basotho traditional clothing including blankets and hats, worn during ceremonies and daily life.</p>
+    </div>
+    <div class="highlight-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG-ajFQ5tMRQZEpsA5Bi9me4ydL4sjuRxvg&s" alt="Music & Dance">
+        <p>Traditional music and dance that celebrate our heritage, accompanied by instruments and songs.</p>
+    </div>
+    <div class="highlight-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE36SfluVdTxBI9JUdZ_RwuIU2cTfQZQeG3w&s" alt="Crafts & Art">
+        <p>Beautiful crafts such as woven baskets, beadwork, and pottery, representing Basotho creativity.</p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Basotho Cultural Heritage. All rights reserved.
+</footer>
+
+</body>
+</html>

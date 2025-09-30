@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music & Dance - Basotho Cultural Heritage</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: skyblue;
+    color: #f2fcfd;
+    text-align: center;
+}
+
+nav {
+    background-color: sandybrown;
+}
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    margin: 0;
+    flex-wrap: wrap;
+}
+.nav-menu li a {
+    color: #f2fcfd;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.nav-menu li a:hover {
+    color: #38FA4F;
+    background-color: #4B0082;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 2.5em;
+}
+
+section {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 12px;
+}
+section h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+section p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+video, audio {
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+.grid-item {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    padding: 15px;
+    transition: transform 0.3s;
+}
+.grid-item:hover {
+    transform: scale(1.05);
+}
+.grid-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: sandybrown;
+    padding: 15px;
+    color: #111;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+    section h2 {
+        font-size: 1.5em;
+    }
+    section p {
+        font-size: 1em;
+    }
+    .grid-item img {
+        height: 150px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <ul class="nav-menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="clothing.html">CLOTHING</a></li>
+        <li><a href="music.html">MUSIC</a></li>
+        <li><a href="crafts.html">CRAFTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+</nav>
+
+<h1>Basotho Music & Dance</h1>
+
+<section>
+    <h2>Traditional Music</h2>
+    <p>Basotho music includes vocal songs, traditional instruments like the lesiba (a stringed instrument), and drums. It is an essential part of ceremonies and community events.</p>
+    <audio controls>
+        <source src="audio/traditional-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</section>
+
+<section>
+    <h2>Traditional Dance</h2>
+    <p>Basotho traditional dances are energetic, expressive, and often performed during festivals, weddings, and social gatherings. They reflect stories, values, and heritage.</p>
+    <video controls>
+        <source src="https://www.tiktok.com/@sothokids/video/7383780441368562950" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</section>
+
+<!-- Grid of Dances & Instruments -->
+<div class="grid-container">
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9hhYoNLMdhvj5Zwm1Fx1G7CYenx-TAamBjg&s" alt="Mokhibo Dance">
+        <p>Mokhibo Dance - Performed during celebrations with synchronized footwork.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcRDqNzIhwH72z_8VQG4DXa2OJhQPYC_0VqQ&s" alt="Lesiba Instrument">
+        <p>Lesiba - A traditional stringed instrument producing unique melodic sounds.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS2Fzo-ZrDQM60QifAe-MsFaiE6Yr2NmewWQ&s" alt="Drumming Ceremony">
+        <p>Drumming Ceremony - Central to community gatherings and storytelling.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm7Igm1XiojkCdAamnDeDdXwPJNR1cQLBYDw&s" alt="Folk Dance">
+        <p>Folk Dance - Showcases traditional attire and rhythmic movements.</p>
+    </div>
+    <div class="grid-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEruPUtIQQqXyUXNYXrGQz4W6Gi0ku2C1nxQ&s" alt="Wedding Dance">
+        <p>Wedding Dance - Celebrates unity and cultural heritage.</p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Basotho Cultural Heritage. All rights reserved.
+</footer>
+
+</body>
+</html>
